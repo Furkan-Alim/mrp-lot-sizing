@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lot sizing — MRP planlayıcı</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/app.css" />
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">IE376 • Lot sizing in MRP systems</p>
+          <h1>MRP lot sizing planlayıcı</h1>
+          <p class="lede">
+            İki ana ürünün <strong>BOM parçaları</strong> için aylık ihtiyaç (mamul talep × birim sarf) ve lot sizing:
+            <span class="nowrap">L4L</span>, <span class="nowrap">Silver–Meal</span>,
+            <span class="nowrap">Least Unit Cost</span>, <span class="nowrap">PPB</span>.
+          </p>
+          <div class="hero-tags">
+            <span class="tag">Tarayıcıda hesap</span>
+            <span class="tag">Excel yükleme</span>
+            <span class="tag">Karşılaştırma tablosu</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-stat">
+            <span class="hero-stat-label">Veri durumu</span>
+            <span id="dataBadge" class="hero-stat-value">Örnek veri</span>
+          </div>
+          <div id="datasetSummary" class="dataset-summary muted"></div>
+          <p class="tiny muted">
+            Örnek veriyi güncellemek için projede <code>python export_sample_data.py</code> çalıştırabilirsin.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar" aria-label="Yöntem rehberi">
+        <div class="sidebar-head">
+          <h2>Yöntem rehberi</h2>
+          <p class="muted small">Slayttaki dört algoritma — seçimin vurgulanır.</p>
+        </div>
+        <div id="methodGuide"></div>
+        <div id="methodDetailPanel" class="method-detail-panel" hidden></div>
+      </aside>
+
+      <main class="main-col">
+        <section class="panel panel-accent">
+          <div class="panel-title-row">
+            <h2>Veri kaynağı</h2>
+          </div>
+          <label class="upload-zone">
+            <input id="fileInput" type="file" accept=".xlsx,.xls" />
+            <span class="upload-zone-title">Excel seç veya örnek veriyle devam et</span>
+            <span class="muted small">
+              <code>montly demand</code> + <code>Birim Sarf</code> + isteğe bağlı <code>Talep- Nihai Stok</code> (Datas.xlsx).
+            </span>
+          </label>
+          <div id="errBox" class="error" role="status"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-title-row">
+            <h2>Parametreler</h2>
+          </div>
+          <div class="param-grid">
+            <label class="field">
+              <span>Lot sizing yöntemi</span>
+              <select id="methodSelect"></select>
+            </label>
+            <label class="field">
+              <span>Başlangıç stoğu</span>
+              <input id="initialInv" type="number" placeholder="Boşsa ürün hedef stoğu" />
+            </label>
+            <label class="field">
+              <span>Kurulum / sipariş maliyeti (S)</span>
+              <input id="orderingCost" type="number" min="0" step="any" value="8000" />
+            </label>
+            <label class="field">
+              <span>Birim · dönem elde tutma (H)</span>
+              <input id="holdingCost" type="number" min="0" step="any" value="30" />
+            </label>
+            <div class="field field-action">
+              <span class="sr-only">Hesapla</span>
+              <button id="btnRecalc" type="button" class="primary wide">Planı güncelle</button>
+            </div>
+          </div>
+          <p id="costHint" class="hint muted small"></p>
+          <div id="methodParams" class="controls hidden"></div>
+        </section>
+
+        <section class="panel panel-output">
+          <div class="panel-title-row">
+            <h2>Çıktılar</h2>
+          </div>
+          <div class="selection-row param-grid">
+            <label class="field">
+              <span>1 — Ana ürün (Art No)</span>
+              <select id="mainProductSelect"></select>
+            </label>
+            <label class="field">
+              <span>2 — Parça (BOM)</span>
+              <select id="componentSelect"></select>
+            </label>
+          </div>
+
+          <div id="metaStrip" class="meta-strip muted small"></div>
+          <div id="summaryBox" class="summary"></div>
+
+          <div class="two-col-output">
+            <div class="chart-wrap">
+              <h3 class="subsection-title">Talep vs planlanan üretim</h3>
+              <canvas id="planChart" height="140"></canvas>
+            </div>
+            <div class="explain-callout">
+              <h3 class="subsection-title">Bu sayfa nasıl çalışır?</h3>
+              <ol class="steps">
+                <li>Dönem başında eldeki stok ve talep okunur.</li>
+                <li>Talep stoğu aşıyorsa lot sizing kuralına göre <strong>aynı dönemde giriş</strong> planlanır.</li>
+                <li>Silver–Meal / LUC / PPB: Excel’deki gibi <strong>mamul adedi</strong> (117/141) üzerinde lot sizing; bileşen = mamul lot × birim sarf.</li>
+                <li><strong>10572287:</strong> tüm yöntemler S=8000 H=30 (Excel 1. ürün sayfaları).</li>
+                <li><strong>40572281:</strong> SM/L4L S=8000 H=30; LUC S=5000 H=10; <strong>PPB S=8000 H=30</strong> (Excel kıyaslama tablosu).</li>
+                <li>Bileşen talebi = mamul aylık talep × birim sarf; <strong>lead time</strong> kadar geriye kaydırılmış sipariş/giriş gösterilir.</li>
+                <li>Tablo, lead time kadar geriden başlar (LT=6 → <strong>Temmuz</strong>); oklar hangi üretimin hangi ay ihtiyacına gittiğini gösterir.</li>
+                <li>
+                  Özet maliyetler kabaca <strong>sipariş sayısı × S</strong> ve <strong>dönem sonu stok × H</strong>
+                  toplamından üretilir — akademik karşılaştırma içindir.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div id="detailSection">
+            <h3 class="subsection-title">Dönem detayı (stok hareketleri)</h3>
+            <p class="muted small">Seçilen yönteme göre başlangıç stoku → giriş → talep → dönem sonu.</p>
+            <div id="waterfallTableWrap"></div>
+          </div>
+
+          <div id="planTableWrap">
+            <h3 class="subsection-title">Özet tablo</h3>
+            <div id="planTable"></div>
+          </div>
+        </section>
+
+        <footer class="footnote panel-foot">
+          <p>
+            Ana ürünler: <strong>10572287</strong>, <strong>40572281</strong> — parça talebi BOM birim sarf ile türetilir. Yerel sunucu:
+            <code>python -m http.server 8090</code>
+          </p>
+        </footer>
+      </main>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,474 @@
+{
+  "months": [
+    "ocak",
+    "şubat",
+    "mart",
+    "nisan",
+    "may",
+    "haziran",
+    "temmuz",
+    "ağustos",
+    "eylül",
+    "ekim",
+    "kasım",
+    "aralık"
+  ],
+  "mainProductArtNos": [
+    "10572287",
+    "40572281"
+  ],
+  "parentProducts": {
+    "10572287": {
+      "artNo": "10572287",
+      "family": "EKHOLMA",
+      "monthlyDemand": [
+        156.25,
+        156.25,
+        156.25,
+        156.25,
+        156.25,
+        156.25,
+        156.25,
+        156.25,
+        187.5,
+        187.5,
+        187.5,
+        187.5
+      ],
+      "monthLabels": [
+        "ocak",
+        "şubat",
+        "mart",
+        "nisan",
+        "may",
+        "haziran",
+        "temmuz",
+        "ağustos",
+        "eylül",
+        "ekim",
+        "kasım",
+        "aralık"
+      ],
+      "yearlyForecast": 2000.0,
+      "targetStock": 153.0,
+      "description": "EKHM 2 LI HEM.GRI/BEJ-10572287 PLS",
+      "parentLabel": "EKHM 2 LI HEM.GRI/BEJ-10572287 PLS"
+    },
+    "40572281": {
+      "artNo": "40572281",
+      "family": "EKHOLMA",
+      "monthlyDemand": [
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        117.0,
+        141.0,
+        141.0,
+        141.0,
+        141.0
+      ],
+      "monthLabels": [
+        "ocak",
+        "şubat",
+        "mart",
+        "nisan",
+        "may",
+        "haziran",
+        "temmuz",
+        "ağustos",
+        "eylül",
+        "ekim",
+        "kasım",
+        "aralık"
+      ],
+      "yearlyForecast": 1500.0,
+      "targetStock": 115.0,
+      "description": "EKHM 2 LI HEM.GRI/YESIL-40572281 PLS",
+      "parentLabel": "EKHM 2 LI HEM.GRI/YESIL-40572281 PLS"
+    }
+  },
+  "bom": {
+    "10572287": [
+      {
+        "id": "02301IK00004-0",
+        "componentCode": "02301IK00004",
+        "description": "60TEX DIK IPI PES PN LGREY K17415/Z11227",
+        "unitConsumption": 490.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "02301IK00014-1",
+        "componentCode": "02301IK00014",
+        "description": "30 TEX OVR IPI PES LGREY K17415/Z11227",
+        "unitConsumption": 1900.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "02310IKP6005-2",
+        "componentCode": "02310IKP6005",
+        "description": "FER 6 MM COATS ED37G-V1 (ZP059) RULO BEJ",
+        "unitConsumption": 3.7,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "02322IKP6009-4",
+        "componentCode": "02322IKP6009",
+        "description": "TIP 6 KUR COATS ED37G-V1 (ZP059)KLSZ BEJ",
+        "unitConsumption": 2.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "02304IK00002-6",
+        "componentCode": "02304IK00002",
+        "description": "BIYE IPLIGI CAP 3 MM ORME IP BEYAZ",
+        "unitConsumption": 17.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IKP1096-8",
+        "componentCode": "01708IKP1096",
+        "description": "ETK DIK 1C70-MAAS BF%100P%78C%22P%100RYC",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IKP1097-9",
+        "componentCode": "01708IKP1097",
+        "description": "ETK YPS 1C70-MAAS BF%100P%78C%22P%100RYC",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IKP1103-10",
+        "componentCode": "01708IKP1103",
+        "description": "ETK YPS LCI 1C80 RIF ES-FR-IT SKL 2",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IKP1091-11",
+        "componentCode": "01708IKP1091",
+        "description": "ETK YPS 1R35-COAIDA(RULO) 240,11x35(3LU)",
+        "unitConsumption": 2.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IKP1100-13",
+        "componentCode": "01708IKP1100",
+        "description": "ETK DIK 1C70-CAB (RWT-28) EKHM",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IK00006-14",
+        "componentCode": "01708IK00006",
+        "description": "ETK DIK NOT IRON (ORTAK)",
+        "unitConsumption": 3.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "02301IK00014-15",
+        "componentCode": "02301IK00014",
+        "description": "30 TEX OVR IPI PES LGREY K17415/Z11227",
+        "unitConsumption": 200.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "01708IK01587-17",
+        "componentCode": "01708IK01587",
+        "description": "ETK YPS IK RENK KOD 135 KAHVERENGI",
+        "unitConsumption": 2.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "15IKEH2000K001HBTK-19",
+        "componentCode": "15IKEH2000K001HBTK",
+        "description": "KES EKHM 2 LI HEM.GRI/BEJ TK",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "005010IK0315-20",
+        "componentCode": "005010IK0315",
+        "description": "HEMMESTA GREY BEIGE 150 CM (DIIB)",
+        "unitConsumption": 6.0,
+        "unit": "M",
+        "leadTimeDays": 6.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 6,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "15IKEH1000SK010001-21",
+        "componentCode": "15IKEH1000SK010001",
+        "description": "KES EKHOLMA SKALARP ASTAR IKL KLT",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      },
+      {
+        "id": "005060AST01A-22",
+        "componentCode": "005060AST01A",
+        "description": "SKALARP ASTAR,GRI,%100PES,110 GR/M²150CM",
+        "unitConsumption": 1.0,
+        "unit": "M",
+        "leadTimeDays": 6.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 6,
+        "parentDescription": "EKHM 2 LI HEM.GRI/BEJ-10572287 +"
+      }
+    ],
+    "40572281": [
+      {
+        "id": "02301IKP0051-23",
+        "componentCode": "02301IKP0051",
+        "description": "60 TX DIK IPI PES C9611/Z11257 5000 MT",
+        "unitConsumption": 490.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "02301IKP0066-24",
+        "componentCode": "02301IKP0066",
+        "description": "30 TX OVR IPI PES 9611 EPIC/Z11257 5000M",
+        "unitConsumption": 1900.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "02310IKP6007-25",
+        "componentCode": "02310IKP6007",
+        "description": "FER 6 MM ED38G-V3 (ZP235) RULO GRI",
+        "unitConsumption": 3.7,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "02322IKP6002-27",
+        "componentCode": "02322IKP6002",
+        "description": "TIP 6 KUR COATS ED38G-V3(ZP235) KLSZ GRI",
+        "unitConsumption": 2.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "02304IK00002-29",
+        "componentCode": "02304IK00002",
+        "description": "BIYE IPLIGI CAP 3 MM ORME IP BEYAZ",
+        "unitConsumption": 17.0,
+        "unit": "M",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IKP1096-32",
+        "componentCode": "01708IKP1096",
+        "description": "ETK DIK 1C70-MAAS BF%100P%78C%22P%100RYC",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IKP1097-33",
+        "componentCode": "01708IKP1097",
+        "description": "ETK YPS 1C70-MAAS BF%100P%78C%22P%100RYC",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IKP1091-34",
+        "componentCode": "01708IKP1091",
+        "description": "ETK YPS 1R35-COAIDA(RULO) 240,11x35(3LU)",
+        "unitConsumption": 2.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IKP1100-36",
+        "componentCode": "01708IKP1100",
+        "description": "ETK DIK 1C70-CAB (RWT-28) EKHM",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IK00006-37",
+        "componentCode": "01708IK00006",
+        "description": "ETK DIK NOT IRON (ORTAK)",
+        "unitConsumption": 3.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IKP1103-38",
+        "componentCode": "01708IKP1103",
+        "description": "ETK YPS LCI 1C80 RIF ES-FR-IT SKL 2",
+        "unitConsumption": 200.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "02301IK00014-39",
+        "componentCode": "02301IK00014",
+        "description": "30 TEX OVR IPI PES LGREY K17415/Z11227",
+        "unitConsumption": 1.0,
+        "unit": "M",
+        "leadTimeDays": 6.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 6,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "01708IK01667-41",
+        "componentCode": "01708IK01667",
+        "description": "ETK YPS IK RENK KOD 35 GRI/YESIL",
+        "unitConsumption": 0.3,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "15IKEH2000K001HYTK-42",
+        "componentCode": "15IKEH2000K001HYTK",
+        "description": "KES EKHM 2 LI HEM.GRI/YESIL TK",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "005010IK0302-43",
+        "componentCode": "005010IK0302",
+        "description": "HEMMESTA GREY GREEN 150 CM (DIIB)",
+        "unitConsumption": 6.0,
+        "unit": "M",
+        "leadTimeDays": 6.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 6,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "15IKEH1000SK010001-44",
+        "componentCode": "15IKEH1000SK010001",
+        "description": "KES EKHOLMA SKALARP ASTAR IKL KLT",
+        "unitConsumption": 1.0,
+        "unit": "ADT",
+        "leadTimeDays": 1.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 1,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      },
+      {
+        "id": "005060AST01A-45",
+        "componentCode": "005060AST01A",
+        "description": "SKALARP ASTAR,GRI,%100PES,110 GR/M²150CM",
+        "unitConsumption": 1.0,
+        "unit": "M",
+        "leadTimeDays": 6.0,
+        "leadTimeWeeks": null,
+        "leadTimeMonths": 6,
+        "parentDescription": "EKHM 2 LI HEM.GRI/YESIL-40572281 +"
+      }
+    ]
+  }
+}

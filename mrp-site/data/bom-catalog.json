@@ -1,0 +1,65 @@
+{
+  "version": "2026-05-workbook",
+  "note": "2.ürün çalışmaları + bom_tree. İki HEMMESTA: 018 direkt (0,351) ve 020.001 bom_tree alt (6,059).",
+  "products": {
+    "40572281": {
+      "lotSizing": {
+        "base": "parent",
+        "note": "2. ürün Excel: lot sizing mamul adedi (117/141); S/H yönteme göre.",
+        "methodCosts": {
+          "L4L": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 },
+          "SM": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 },
+          "LUC": { "orderingCost": 5000, "holdingCostPerUnitPerPeriod": 10 },
+          "PPB": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 }
+        }
+      },
+      "rows": [
+        { "level": "001", "componentCode": "02301IKP0051", "description": "60 TX DIK IPI PES C9611/Z11257 5000 MT", "unitConsumption": 487.5, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "002", "componentCode": "02301IKP0066", "description": "30 TX OVR IPI PES 9611 EPIC/Z11257 5000M", "unitConsumption": 1933.75, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "003", "componentCode": "02310IKP6007", "description": "FER 6 MM ED38G-V3 (ZP235) RULO GRI", "unitConsumption": 3.696, "unit": "M", "leadTimeDays": 20, "supplyType": "external" },
+        { "level": "005", "componentCode": "02322IKP6002", "description": "TIP 6 KUR COATS ED38G-V3(ZP235) KLSZ GRI", "unitConsumption": 2, "unit": "ADT", "leadTimeDays": 20, "supplyType": "external" },
+        { "level": "007", "componentCode": "02304IK00002", "description": "BIYE IPLIGI CAP 3 MM ORME IP BEYAZ", "unitConsumption": 17.22, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "010", "componentCode": "01708IKP1096", "description": "ETK DIK 1C70-MAAS BF%100P%78C%22P%100RYC", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "011", "componentCode": "01708IKP1097", "description": "ETK YPS 1C70-MAAS BF%100P%78C%22P%100RYC", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "012", "componentCode": "01708IKP1091", "description": "ETK YPS 1R35-COAIDA(RULO) 240,11x35(3LU)", "unitConsumption": 2, "unit": "ADT", "leadTimeDays": 10, "supplyType": "external" },
+        { "level": "014", "componentCode": "01708IKP1100", "description": "ETK DIK 1C70-CAB (RWT-28) EKHM", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "017", "componentCode": "02301IK00014", "description": "30 TEX OVR IPI PES LGREY K17415/Z11227", "unitConsumption": 200.086, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "018", "componentCode": "005010IK0302", "description": "HEMMESTA GREY GREEN 150 CM (DIIB) — direkt sarf", "unitConsumption": 0.351, "unit": "M", "leadTimeDays": 155, "supplyType": "external" },
+        { "level": "019", "componentCode": "01708IK01667", "description": "ETK YPS IK RENK KOD 35 GRI/YESIL", "unitConsumption": 2, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "020", "componentCode": "15IKEH2000K001HYTK", "description": "KES EKHM 2 LI HEM.GRI/YESIL TK", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 4, "supplyType": "internal" },
+        { "level": "020.001", "componentCode": "005010IK0302", "description": "HEMMESTA GREY GREEN 150 CM (DIIB) — KES alt", "unitConsumption": 6.059, "unit": "M", "leadTimeDays": 155, "supplyType": "external", "parentLevel": "020" },
+        { "level": "021", "componentCode": "15IKEH1000SK010001", "description": "KES EKHOLMA SKALARP ASTAR IKL KLT", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 4, "supplyType": "internal" },
+        { "level": "021.001", "componentCode": "005060AST01A", "description": "SKALARP ASTAR,GRI,%100PES,110 GR/M²150CM", "unitConsumption": 0.915, "unit": "M", "leadTimeDays": 155, "supplyType": "external", "parentLevel": "021" }
+      ]
+    },
+    "10572287": {
+      "lotSizing": {
+        "base": "parent",
+        "methodCosts": {
+          "L4L": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 },
+          "SM": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 },
+          "LUC": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 },
+          "PPB": { "orderingCost": 8000, "holdingCostPerUnitPerPeriod": 30 }
+        }
+      },
+      "rows": [
+        { "level": "001", "componentCode": "02301IK00004", "description": "60TEX DIK IPI PES PN LGREY K17415/Z11227", "unitConsumption": 487.5, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "002", "componentCode": "02301IK00014", "description": "30 TEX OVR IPI PES LGREY K17415/Z11227", "unitConsumption": 1933.75, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "003", "componentCode": "02310IKP6005", "description": "FER 6 MM COATS ED37G-V1 (ZP059) RULO BEJ", "unitConsumption": 3.696, "unit": "M", "leadTimeDays": 20, "supplyType": "external" },
+        { "level": "005", "componentCode": "02322IKP6009", "description": "TIP 6 KUR COATS ED37G-V1 (ZP059)KLSZ BEJ", "unitConsumption": 2, "unit": "ADT", "leadTimeDays": 20, "supplyType": "external" },
+        { "level": "007", "componentCode": "02304IK00002", "description": "BIYE IPLIGI CAP 3 MM ORME IP BEYAZ", "unitConsumption": 17.22, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "010", "componentCode": "01708IKP1096", "description": "ETK DIK 1C70-MAAS BF%100P%78C%22P%100RYC", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "011", "componentCode": "01708IKP1097", "description": "ETK YPS 1C70-MAAS BF%100P%78C%22P%100RYC", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "012", "componentCode": "01708IKP1091", "description": "ETK YPS 1R35-COAIDA(RULO) 240,11x35(3LU)", "unitConsumption": 2, "unit": "ADT", "leadTimeDays": 10, "supplyType": "external" },
+        { "level": "014", "componentCode": "01708IKP1100", "description": "ETK DIK 1C70-CAB (RWT-28) EKHM", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "017", "componentCode": "02301IK00014", "description": "30 TEX OVR IPI PES LGREY K17415/Z11227 (2)", "unitConsumption": 200.086, "unit": "M", "leadTimeDays": 15, "supplyType": "external" },
+        { "level": "018", "componentCode": "005010IK0315", "description": "HEMMESTA GREY BEIGE 150 CM (DIIB) — direkt sarf", "unitConsumption": 0.351, "unit": "M", "leadTimeDays": 155, "supplyType": "external" },
+        { "level": "019", "componentCode": "01708IK01587", "description": "ETK YPS IK RENK KOD 135 KAHVERENGI", "unitConsumption": 2, "unit": "ADT", "leadTimeDays": 7, "supplyType": "external" },
+        { "level": "020", "componentCode": "15IKEH2000K001HBTK", "description": "KES EKHM 2 LI HEM.GRI/BEJ TK", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 4, "supplyType": "internal" },
+        { "level": "020.001", "componentCode": "005010IK0315", "description": "HEMMESTA GREY BEIGE 150 CM (DIIB) — KES alt", "unitConsumption": 6.059, "unit": "M", "leadTimeDays": 155, "supplyType": "external", "parentLevel": "020" },
+        { "level": "021", "componentCode": "15IKEH1000SK010001", "description": "KES EKHOLMA SKALARP ASTAR IKL KLT", "unitConsumption": 1, "unit": "ADT", "leadTimeDays": 4, "supplyType": "internal" },
+        { "level": "021.001", "componentCode": "005060AST01A", "description": "SKALARP ASTAR,GRI,%100PES,110 GR/M²150CM", "unitConsumption": 0.915, "unit": "M", "leadTimeDays": 155, "supplyType": "external", "parentLevel": "021" }
+      ]
+    }
+  }
+}
